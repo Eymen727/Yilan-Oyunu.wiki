@@ -14,4 +14,4 @@ Serbest Geçiş: Yılan kendi vücudunun içinden geçebilir, bu yüzden kendini
 
 Rekor Kırma: Oyun bittiğinde elde ettiğiniz skor gösterilir. Eğer önceki en yüksek skorunuzu geçtiyseniz, yeni rekorunuz kaydedilir. Amacınız, her oyunda kendi rekorunuzu kırmaktır!
 
-İyi eğlenceler!  [DETAYLI BİLGİ](https://github.com/Eymen727/Yilan-Oyunu)
+İyi eğlenceler! 🐍   [DETAYLI BİLGİ](https://github.com/Eymen727/Yilan-Oyunu)
